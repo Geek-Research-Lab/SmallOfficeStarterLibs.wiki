@@ -10,7 +10,7 @@ Libraries that are built for the Small Office Starter Offline Software.
 * Accounts
 
 ### Documentation
-* User Credentials
+* <a href="https://github.com/Geek-Research-Lab/SmallOfficeStarterLibs/wiki/User-Credentials">User Credentials</a>
 * Front Desk
 * HR / Payroll
 * Accounts

@@ -11,6 +11,6 @@ Libraries that are built for the Small Office Starter Offline Software.
 
 ### Documentation
 * <a href="https://github.com/Geek-Research-Lab/SmallOfficeStarterLibs/wiki/User-Credentials">User Credentials</a>
-* Front Desk
+* <a href="https://github.com/Geek-Research-Lab/SmallOfficeStarterLibs/wiki/Front-Desk">Front Desk</a>
 * HR / Payroll
 * Accounts
